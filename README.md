@@ -1,10 +1,13 @@
-#### `LLM - DUO - RUN AWAY - #01`
+#### **`LLM - DUO - RUN AWAY - #01`**
 
-#### `WHAT'S INSIDE THE BLACK BOX ?` 
+
+---
+
+#### **`WHAT'S INSIDE THE BLACK BOX ?`**
 
 ------------------------------------------------------------------------
 
-#### `INTRODUCTION`
+#### **`INTRODUCTION`**
 
 Within THE KUZ NETWORK laboratory, a new experiment will soon be set up
 around the local execution of open-source language models. This project,
@@ -28,7 +31,7 @@ built from a technical perspective.
 
 ------------------------------------------------------------------------
 
-#### `OVERALL ARCHITECTURE`
+#### **`OVERALL ARCHITECTURE`**
 
 The lab will rely on a simple distributed architecture built around two
 physical nodes connected over the local network.
@@ -57,7 +60,7 @@ management of turn order.
 
 ------------------------------------------------------------------------
 
-#### `HARDWARE INFRASTRUCTURE`
+#### **`HARDWARE INFRASTRUCTURE`**
 
 Machine A will be the main workstation of the lab. It will be equipped
 with an Intel i9 processor, 32 GB RAM, and an NVIDIA RTX 5060 8G VRAM.
@@ -78,7 +81,7 @@ system will be built around them.
 
 ------------------------------------------------------------------------
 
-#### `OPENS-SOURCE TOOLS AND COMPONENTS`
+#### **`OPENS-SOURCE TOOLS AND COMPONENTS`**
 
 The lab will rely on a set of relatively lightweight open-source tools
 suited to this type of experimentation.
@@ -112,7 +115,7 @@ the orchestration program.
 
 ------------------------------------------------------------------------
 
-#### `TECHNICAL DEPLOYMENT`
+#### **`TECHNICAL DEPLOYMENT`**
 
 The lab deployment will begin with the preparation of both machines. The
 operating system will first need to be installed, the base updates
@@ -157,9 +160,12 @@ logic.
 
 ------------------------------------------------------------------------
 
-#### `ORCHESTRATOR DESIGN`
+#### **`ORCHESTRATOR DESIGN`**
 
-#### `WEB CONSOLE ORCHESTRATOR - APPLICATION LAYER`
+
+---
+
+#### **`WEB CONSOLE ORCHESTRATOR - APPLICATION LAYER`**
 
 The project integrates a web-based control console developed in PHP.
 This layer provides real-time interaction with the orchestrator while
@@ -276,7 +282,7 @@ readable, and reproducible loop between the two nodes.
 
 ------------------------------------------------------------------------
 
-#### `SOFTWARE DEPLOYMENT SEQUENCE`
+#### **`SOFTWARE DEPLOYMENT SEQUENCE`**
 
 The lab will probably be built in successive stages. The first phase
 will consist in validating each machine independently. stable system,
@@ -305,7 +311,7 @@ friction points quickly, and evolve the project cleanly.
 
 ------------------------------------------------------------------------
 
-#### `PROJECT PURPOSE`
+#### **`PROJECT PURPOSE`**
 
 Through Local LLM Duo, the KUZ NETWORK laboratory will set up an
 experimental environment focused on local open-source LLMs, GPU-based
@@ -326,7 +332,7 @@ same application loop.
 
 ------------------------------------------------------------------------
 
-#### `API ENDPOINTS - ORCHESTRATOR`
+#### **`API ENDPOINTS - ORCHESTRATOR`**
 
 The orchestrator exposes a minimal HTTP interface to allow interaction
 with the web console.
@@ -349,7 +355,7 @@ Returns full conversation history.
 
 ------------------------------------------------------------------------
 
-#### `DATA FLOW SCHEMA`
+#### **`DATA FLOW SCHEMA`**
 
 User → Web UI (PHP) → API call → Python Orchestrator\
 → Model A (Machine A)\
@@ -360,7 +366,7 @@ User → Web UI (PHP) → API call → Python Orchestrator\
 
 ------------------------------------------------------------------------
 
-#### `SESSION FILE STRUCTURE`
+#### **`SESSION FILE STRUCTURE`**
 
 Each session can be stored as JSON -->
 
@@ -372,7 +378,7 @@ This enables replay, audit, and debugging.
 
 ------------------------------------------------------------------------
 
-#### `FUTURE EXTENSIONS`
+#### **`FUTURE EXTENSIONS`**
 
 Planned improvements -->
 
@@ -386,7 +392,7 @@ The system is designed to evolve without modifying core architecture.
 
 ------------------------------------------------------------------------
 
-#### `KUSANAGI8200 - THE KUZ NETWORK - @2026`
+#### **`KUSANAGI8200 - THE KUZ NETWORK - @2026`**
 
 ---
 
