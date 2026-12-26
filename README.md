@@ -1,5 +1,7 @@
 #### **`LLM - DUO - RUN AWAY - #01`**
 
+[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/KUZ-LLM-DUO-PROJECT)&#8202;![LOCAL AI](https://img.shields.io/badge/LOCAL%20AI-555555?style=flat-square)&#8202;![LLM DUO](https://img.shields.io/badge/LLM%20DUO-555555?style=flat-square)&#8202;![LINUX](https://img.shields.io/badge/LINUX-555555?style=flat-square)
+
 
 ---
 
@@ -28,6 +30,15 @@ to create a continuous inference loop between two model instances.
 The installation is done. This document therefore presents the planned
 architecture, the tools that will be used, and the way the lab will be
 built from a technical perspective.
+
+---
+
+#### **`TABLE OF CONTENTS`**
+
+Select a section to expand or collapse its contents. All sections are closed by default.
+
+<details>
+<summary><strong><code>OVERALL ARCHITECTURE</code></strong></summary>
 
 ------------------------------------------------------------------------
 
@@ -58,6 +69,11 @@ The system will therefore rely on a chain of requests controlled by the
 orchestrator, with preservation of the conversational context and
 management of turn order.
 
+</details>
+
+<details>
+<summary><strong><code>HARDWARE INFRASTRUCTURE</code></strong></summary>
+
 ------------------------------------------------------------------------
 
 #### **`HARDWARE INFRASTRUCTURE`**
@@ -78,6 +94,11 @@ separate GPU workloads, and actual inter-machine communication.
 This matters because the experiment will not only focus on the responses
 produced by the models, but also on the way a lightweight multi-node
 system will be built around them.
+
+</details>
+
+<details>
+<summary><strong><code>OPENS-SOURCE TOOLS AND COMPONENTS</code></strong></summary>
 
 ------------------------------------------------------------------------
 
@@ -112,6 +133,11 @@ switch engines or models over time.
 The overall design will therefore rely on four clearly separated layers -->
 the Linux system, the NVIDIA GPU stack, the local inference engine, and
 the orchestration program.
+
+</details>
+
+<details>
+<summary><strong><code>TECHNICAL DEPLOYMENT</code></strong></summary>
 
 ------------------------------------------------------------------------
 
@@ -157,6 +183,11 @@ before any advanced optimization.
 When both machines are able to answer inference calls independently, the
 next step will be to connect both services within the same application
 logic.
+
+</details>
+
+<details>
+<summary><strong><code>ORCHESTRATOR DESIGN</code></strong></summary>
 
 ------------------------------------------------------------------------
 
@@ -280,6 +311,11 @@ and user messages, or a configuration mode based on YAML or JSON files.
 At first, however, the priority will remain the creation of a stable,
 readable, and reproducible loop between the two nodes.
 
+</details>
+
+<details>
+<summary><strong><code>SOFTWARE DEPLOYMENT SEQUENCE</code></strong></summary>
+
 ------------------------------------------------------------------------
 
 #### **`SOFTWARE DEPLOYMENT SEQUENCE`**
@@ -309,6 +345,11 @@ of technical building blocks validated one by one. This method will make
 it possible to keep a clear understanding of the system, identify
 friction points quickly, and evolve the project cleanly.
 
+</details>
+
+<details>
+<summary><strong><code>PROJECT PURPOSE</code></strong></summary>
+
 ------------------------------------------------------------------------
 
 #### **`PROJECT PURPOSE`**
@@ -329,6 +370,11 @@ practical testbed for exploring the behavior of open-source models,
 context management, the stability of a local inference engine, and the
 orchestration logic required to coordinate multiple nodes inside the
 same application loop.
+
+</details>
+
+<details>
+<summary><strong><code>API ENDPOINTS - ORCHESTRATOR</code></strong></summary>
 
 ------------------------------------------------------------------------
 
@@ -353,6 +399,11 @@ Returns current execution state.
 GET /transcript/{session_id}\
 Returns full conversation history.
 
+</details>
+
+<details>
+<summary><strong><code>DATA FLOW SCHEMA</code></strong></summary>
+
 ------------------------------------------------------------------------
 
 #### **`DATA FLOW SCHEMA`**
@@ -363,6 +414,11 @@ User → Web UI (PHP) → API call → Python Orchestrator\
 → Model B (Machine B)\
 → Orchestrator loop\
 → PHP → UI rendering
+
+</details>
+
+<details>
+<summary><strong><code>SESSION FILE STRUCTURE</code></strong></summary>
 
 ------------------------------------------------------------------------
 
@@ -375,6 +431,11 @@ Each session can be stored as JSON -->
 "content" --> "...", "time" --> "..." } \] }
 
 This enables replay, audit, and debugging.
+
+</details>
+
+<details>
+<summary><strong><code>FUTURE EXTENSIONS</code></strong></summary>
 
 ------------------------------------------------------------------------
 
@@ -389,6 +450,8 @@ Planned improvements -->
 -   Metrics dashboard (latency, tokens, GPU usage)
 
 The system is designed to evolve without modifying core architecture.
+
+</details>
 
 ------------------------------------------------------------------------
 
